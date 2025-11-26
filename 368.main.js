@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunktemplate_repo=self.webpackChunktemplate_repo||[]).push([[368],{368:(e,p,s)=>{e.exports=s.p+"5e9e2bcb9dda338c201a.svg"}}]);
